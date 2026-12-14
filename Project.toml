@@ -1,0 +1,27 @@
+name = "HeatPlate"
+uuid = "1a844538-8360-45cb-824d-65d137c54b04"
+version = "0.1.0"
+
+[deps]
+FFMPEG_jll = "b22a6f82-2f65-5046-a5b2-351ab43fb4e5"
+Ferrite = "c061ca5d-56c9-439f-9c0e-210fe06d3992"
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+Makie = "ee78f7c6-11fb-53f2-987a-cfe4a2b5a57a"
+SparseArrays = "2f01184e-e22b-5df5-ae63-d93ebab69eaf"
+
+[compat]
+FFMPEG_jll = "9"
+CairoMakie = "0.15"
+Ferrite = "1.7"
+LinearAlgebra = "1.10"
+Makie = "0.24"
+SparseArrays = "1.10"
+Test = "1.10"
+julia = "1.10"
+
+[extras]
+CairoMakie = "13f3f980-e62b-5c42-98c6-ff1f3baf88f0"
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test", "CairoMakie"]
